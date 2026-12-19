@@ -1,26 +1,36 @@
-# Hi, I'm Aadhithan 👋
+# Hi, I'm Aadhithan M 👋
 
-💻 Frontend Web Developer  
-🐍 Python Developer  
-🎨 Graphic Designer  
+### PHP Laravel Developer | Web Developer | Graphic Designer
+
+I'm a Computer Science graduate passionate about building responsive websites, developing web applications, and creating creative designs.
 
 ## About Me
-I am passionate about web development and creating responsive websites.
-Currently seeking internship opportunities to improve my skills and gain industry experience.
+- 💻 PHP Laravel Web Developer
+- 🎓 BE Computer Science
+- 🏢 Completed a 7-month internship at Ardhas Technology
+- 🎨 Completed 400+ graphic design projects
+- 📍 Coimbatore, Tamil Nadu, India
 
-## Skills
-- HTML
-- CSS
-- JavaScript
-- Python
-- Git & GitHub
+## Technical Skills
+- **Languages:** PHP, JavaScript, Python
+- **Framework:** Laravel, Bootstrap
+- **Database:** MySQL
+- **Frontend:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
 
-## Projects
-- Personal Portfolio Website
-
-## Currently Learning
-- React.js
-- Modern Frontend Development
+## Design Skills
+- Adobe Photoshop
+- Canva
+- CapCut
+- VN
+- Premiere Pro
 
 ## Connect With Me
-LinkedIn: www.linkedin.com/in/aadhithan-m-474a95279
+- **Email:** aadhithan0520@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/aadhithan0520/
+- **GitHub:** https://github.com/aadhithan0520
+- **Instagram:** anon_designs_kcry
+
+---
+
+⭐ Thanks for visiting my profile!
