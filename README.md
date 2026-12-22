@@ -10,61 +10,57 @@ I’m a Computer Science graduate passionate about building responsive web appli
   </a>
 </p>
 
-👨‍💻 About Me
+## 🚀 About Me
 
-* 💻 PHP Laravel Web Developer
-* 🎓 B.E. Computer Science and Engineering
-* 🏢 7 Months of Internship Experience at Ardhas Technology
-* 🎨 Completed 400+ Freelance Graphic Design Projects
-* 📍 Coimbatore, Tamil Nadu, India
-* 🚀 Interested in Web Development and UI Design
+* 💻 PHP Laravel Web Developer based in Coimbatore, Tamil Nadu, India
+* 🎓 Completed a 7-month PHP Laravel Developer Internship at Ardhas Technology (June-December 2026)
+* 🌐 Worked on an Embassy Government Website project using Laravel
+* 🎨 Created 400+ design projects, including posters, banners, logos, and social media creatives
+* 🌱 Currently improving my skills in Laravel development, backend development, and modern web technologies
+* 🔍 Open to Junior Laravel Developer / PHP Developer roles in Coimbatore (can join January 2027)
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-* Programming Languages: PHP, JavaScript, Python
-* Frameworks: Laravel, Bootstrap
-* Frontend: HTML5, CSS3
-* Database: MySQL
-* Development Tools: Git, GitHub, Visual Studio Code
+* **Programming Languages:** PHP, JavaScript, Python
+* **Frameworks & Libraries:** Laravel, Bootstrap
+* **Frontend:** HTML5, CSS3, jQuery
+* **Database:** MySQL
+* **Version Control:** Git, GitHub
+* **Design Tools:** Adobe Photoshop, Canva
+* **Video Editing:** Basic Video Editing
 
-🎨 Design Skills
+## 💼 Experience
 
-* Adobe Photoshop
-* Canva
-* CapCut
-* VN Video Editor
-* Adobe Premiere Pro
+### PHP Laravel Web Developer Intern | Ardhas Technology (June-December 2026)
 
-💼 Professional Experience
+* Developed and maintained web applications using PHP and Laravel
+* Worked on responsive user interfaces using HTML, CSS, JavaScript, and Bootstrap
+* Integrated MySQL databases and performed CRUD operations
+* Worked on an Embassy Government Website project
+* Improved website performance, functionality, and user experience
 
-PHP Laravel Web Developer Intern | Ardhas Technology
+## 📌 Featured Work
 
-* Contributed to the development and maintenance of an Embassy Government Website.
-* Worked on frontend and backend development using PHP and Laravel.
-* Implemented CRUD operations and form validation.
-* Worked with Laravel routes, controllers, models and MySQL.
-* Supported website maintenance and debugging.
+### Embassy Government Website
 
-🚀 Projects
+Developed web application features using PHP Laravel, MySQL, HTML, CSS, JavaScript, and Bootstrap during my internship.
 
-1. Embassy Government Website
+### Personal Portfolio Website
 
-* Contributed to frontend and backend development.
-* Worked with PHP, Laravel and MySQL.
+Created a responsive personal portfolio website to showcase my skills, experience, projects, and design work.
 
-2. Freelance Graphic Design
+### Graphic Design Projects
 
-* Completed 400+ client projects.
-* Designed posters, wedding invitations, banners and social media creatives.
+Designed 400+ creative projects, including posters, banners, logos, brochures, and social media designs.
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-* 🌐 Portfolio: Visit Website
-* 💼 LinkedIn: Aadhithan M
-* 💻 GitHub: aadhithan0520
+* 🌐 Portfolio: [Visit Website](https://aadhithan0520.github.io)
+* 💼 LinkedIn: [Aadhithan M](https://www.linkedin.com/in/aadhithan0520/)
+* 💻 GitHub: [aadhithan0520](https://github.com/aadhithan0520)
 * 📧 Email: aadhithan0520@gmail.com
-* 🎨 Instagram: anon_designs_kcry
+* 📸 Instagram: @aadhithan_m_0520
 
-⸻
+---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my GitHub profile!
